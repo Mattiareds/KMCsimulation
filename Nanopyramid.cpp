@@ -73,7 +73,7 @@ int main(){
     
     g_shell.pv_substitution();
     g_shell.test_border(g_core);
-   
+
     //simulation
     alg.simulation();
     
